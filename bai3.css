@@ -1,0 +1,17 @@
+.parent{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    height: 100vh;
+    align-items: center;
+    background-color:#FFFFFF;
+}
+.child img{
+    
+    border-radius: 12px;
+    object-fit: cover;
+    width: 260px;
+    height: 180px;
+}

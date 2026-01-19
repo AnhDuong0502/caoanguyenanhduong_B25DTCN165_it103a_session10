@@ -1,0 +1,21 @@
+.parent {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+    width: 900px;        
+    margin: 0 auto;
+    background-color: #F4F4F4;
+}
+
+.child {
+    width: 260px;
+    margin-bottom: 20px;
+}
+
+.child img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}

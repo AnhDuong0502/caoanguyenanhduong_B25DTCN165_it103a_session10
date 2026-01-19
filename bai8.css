@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* HEADER */
+.header {
+    height: 56px;
+    background: #111;
+    color: #d4af37;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+}
+
+.header nav a {
+    color: #ddd;
+    margin-left: 28px;
+    text-decoration: none;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.header nav a:hover {
+    color: #d4af37;
+}
+
+/* HERO */
+.hero {
+    height: 420px;
+    background: url("https://images.unsplash.com/photo-1542314831-068cd1dbfeeb")
+        center / cover no-repeat;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+    position: relative;
+    height: 100%;
+    color: #fff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero-content img {
+    width: 1440px;
+    height: 450px;
+    margin-bottom: 20px;
+}
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 14px;
+}
+
+.hero p {
+    font-size: 15px;
+    line-height: 1.7;
+    opacity: 0.9;
+}
+
+.hero button {
+    margin-top: 22px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 22px;
+    background: #d4af37;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* FEATURED */
+.featured {
+    padding: 70px 0;
+    text-align: center;
+    background: #fff;
+}
+
+.featured h2 {
+    font-size: 26px;
+}
+
+.line {
+    width: 60px;
+    height: 3px;
+    background: #d4af37;
+    margin: 14px auto 44px;
+}
+
+.dish-list {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+}
+
+.dish {
+    width: 260px;
+    height: 200px;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+}
+
+.dish img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.dish:hover img {
+    transform: scale(1.08);
+}
+
+.about {
+    background: #111;
+    color: #fff;
+    padding: 70px 140px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #d4af37;
+    font-size: 26px;
+}
+
+.about p {
+    margin-top: 18px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #ccc;
+}
+
+
+footer {
+    background: #0c0c0c;
+    color: #aaa;
+    text-align: center;
+    padding: 14px;
+    font-size: 13px;
+}
